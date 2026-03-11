@@ -1,0 +1,11 @@
+/vendor
+/storage/*
+!storage/csv/
+.env
+/public/signature
+/public/uploads/
+/public/sig/
+/public/log.txt
+.idea
+/public/css/style.css
+/public/css/style.css.map

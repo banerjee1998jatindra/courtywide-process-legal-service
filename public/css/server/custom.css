@@ -1,0 +1,7 @@
+.height-auto{
+    height: auto !important;
+}
+
+#add-status td{
+    vertical-align: baseline;
+}
